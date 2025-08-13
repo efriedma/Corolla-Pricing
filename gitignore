@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+
+# OS / Editors
+.DS_Store
+.idea/
+.vscode/
+
+# Data & artifacts (keep raw CSV tracked, ignore heavy outputs)
+data/*.parquet
+data/*.feather
+data/*.pkl
+data/*.zip
+data/*.gz
+
+# Outputs
+models/
+reports/
+figures/
+logs/
+*.log
+
+# Project-specific
+src/toyota_tree/__pycache__/
+notebooks/cleaned/
